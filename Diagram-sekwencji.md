@@ -1,1 +1,1 @@
-![Diagram sekwencji](http://s21.postimg.org/d56ux829j/sequence.png)
+![Diagram sekwencji](http://s27.postimg.org/le3pd5sab/sequence.png)
