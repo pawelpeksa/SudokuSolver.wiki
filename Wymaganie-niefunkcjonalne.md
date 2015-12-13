@@ -3,3 +3,6 @@
 - wszystkie możliwe błędy muszą być obsługiwane
 - jak największe pokrycie kodu testami
 - system ma zostać zrealizowany jako klient-serwer (wszystkie obliczenia mają być przeprowadzane po stronie serwera)
+- użycie modułu socketserver lub wątków do obsługi strony klient-serwer
+- użycie biblioteki OpenCV do analizy obrazów
+- automatyczne wykrycie i wczytanie obrazu
