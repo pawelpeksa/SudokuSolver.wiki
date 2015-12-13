@@ -1,0 +1,5 @@
+- system ma działać stabilnie
+- system ma być wydajny (do rozwiązywania Sudoku należy użyć algorytmu Backtrack)
+- wszystkie możliwe błędy muszą być obsługiwane
+- jak największe pokrycie kodu testami
+- system ma zostać zrealizowany jako klient-serwer (wszystkie obliczenia mają być przeprowadzane po stronie serwera)
